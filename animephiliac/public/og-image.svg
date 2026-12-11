@@ -1,0 +1,10 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0B1020"/>
+  <circle cx="600" cy="315" r="200" stroke="#3B82F6" stroke-width="4" opacity="0.3"/>
+  <circle cx="600" cy="315" r="180" stroke="#3B82F6" stroke-width="2"/>
+  <text x="600" y="280" font-family="system-ui, sans-serif" font-size="48" font-weight="bold" fill="white" text-anchor="middle">Animephiliac</text>
+  <text x="600" y="340" font-family="system-ui, sans-serif" font-size="24" fill="#94A3B8" text-anchor="middle">AI &amp; Cybersecurity Innovation Studio</text>
+  <text x="600" y="400" font-family="system-ui, sans-serif" font-size="20" fill="#3B82F6" text-anchor="middle">Engineering Intelligence. Securing Tomorrow.</text>
+  <line x1="400" y1="440" x2="800" y2="440" stroke="#3B82F6" stroke-width="2" opacity="0.5"/>
+  <text x="600" y="480" font-family="system-ui, sans-serif" font-size="16" fill="#64748B" text-anchor="middle">animephiliac.dev</text>
+</svg>
