@@ -184,6 +184,9 @@ be asked again:
    the skill update in the same commit or a second one.
 5. Push the current branch: `git push origin <branch>`. If the SSH alias/key or upstream
    is not configured, try `git push -u origin <branch>` once, then report the exact error
-   instead of guessing credentials. Never force-push or rewrite history.
+   instead of guessing credentials. If the push is rejected because the remote has newer
+   commits, run `git fetch origin`, inspect `git log --oneline --graph --all` and
+   `git show --stat origin/<branch>`, then `git rebase origin/<branch>` (or merge) and
+   push again. Never force-push or rewrite shared history.
 6. Report the commit hash and the remote branch/URL in the final response. If push fails,
    leave the commit in place and clearly state what the user must run or configure.
