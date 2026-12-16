@@ -599,3 +599,100 @@ code, pre, kbd, samp {
     break-inside: avoid;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Interactive Riemann Hypothesis article
+   Scoped `rh-` helpers used by the article's visual labs and equation blocks.
+   --------------------------------------------------------------------------- */
+
+.rh-math {
+  font-family: "Cambria Math", "STIX Two Text", Georgia, "Times New Roman", serif;
+  font-style: italic;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+}
+
+.rh-math .rh-rm {
+  font-style: normal;
+}
+
+.rh-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.rh-dot-grid {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.25) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+@keyframes rh-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.rh-drift {
+  animation: rh-drift 7s ease-in-out infinite;
+}
+
+@keyframes rh-pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(59, 130, 246, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
+  }
+}
+
+.rh-pulse {
+  animation: rh-pulse-ring 2.4s ease-out infinite;
+}
+
+@keyframes rh-dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.rh-dash-flow {
+  animation: rh-dash 2.4s linear infinite;
+}
+
+@keyframes rh-pop {
+  0% {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.rh-pop {
+  animation: rh-pop 0.35s ease-out both;
+}
+
+input[type="range"].rh-range {
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+.rh-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.5) transparent;
+}

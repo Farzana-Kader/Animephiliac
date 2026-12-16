@@ -7,6 +7,8 @@ import { Footer } from "@/components/layout/Footer";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { articles, getArticle } from "@/data/articles";
+import { RIEMANN_ARTICLE_SLUG } from "@/data/riemann";
+import { RiemannHypothesisArticle } from "@/components/articles/riemann/RiemannHypothesisArticle";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -42,6 +44,10 @@ export default async function ArticlePage({ params }: Props) {
   }
 
   const otherArticles = articles.filter((a) => a.slug !== article.slug).slice(0, 2);
+
+  if (article.slug === RIEMANN_ARTICLE_SLUG) {
+    return <RiemannHypothesisArticle article={article} otherArticles={otherArticles} />;
+  }
 
   return (
     <>

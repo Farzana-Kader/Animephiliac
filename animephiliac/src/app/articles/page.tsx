@@ -10,7 +10,7 @@ import { articles } from "@/data/articles";
 export const metadata = {
   title: "Articles",
   description:
-    "Technical writing on AI engineering, security research, and building reliable systems from the Animephiliac team.",
+    "Technical writing on AI engineering, security research, mathematics, and building reliable systems from the Animephiliac team.",
 };
 
 export default function ArticlesPage() {
@@ -25,7 +25,7 @@ export default function ArticlesPage() {
                 Articles
               </SectionTitle>
               <SectionSubtitle size="md" tone="onDark">
-                Technical writing on AI engineering, security research, and building reliable systems. Written by practitioners, for practitioners.
+                Technical writing on AI engineering, security research, mathematics, and building reliable systems. Written by practitioners, for practitioners.
               </SectionSubtitle>
             </SectionHeader>
           </Container>

@@ -12,6 +12,21 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "the-riemann-hypothesis",
+    title: "The Riemann Hypothesis: The Mystery Hidden in Prime Numbers",
+    excerpt:
+      "An interactive journey from Euclid's primes to the critical line: what the Riemann Hypothesis really says, why it held mathematics captive for 167 years, and what changed in 2026.",
+    publishedAt: "2026-12-16",
+    readTime: "32 min",
+    tags: ["Mathematics", "Number Theory", "Interactive"],
+    image: "/images/articles/riemann-hypothesis/prime-galaxy.webp",
+    imageAlt: "Conceptual illustration of prime numbers spiralling around the critical line Re(s) = 1/2",
+    body: [
+      "The Riemann Hypothesis is one of the simplest statements in mathematics and one of the hardest to prove. This interactive deep dive explains where it came from, what it claims about the primes, and what changed in November 2026.",
+      "## An interactive deep dive. Open the full article to explore the animated sieve, the critical strip, the music of the primes, and the 2026 formal-proof update.",
+    ],
+  },
+  {
     slug: "building-reliable-ai-agents",
     title: "Building Reliable AI Agents: An Engineering Checklist",
     excerpt:
